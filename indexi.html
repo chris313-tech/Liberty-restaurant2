@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liberty Restaurant - Akim Oda</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Segoe UI,Arial,sans-serif;background:#f4f6f9;font-size:24px;color:#333}
+
+header{background:linear-gradient(90deg,#8B0000,#ff6b00);color:#fff;padding:40px;text-align:center}
+header h1{font-size:60px}
+header p{font-size:26px}
+
+nav{background:#222;padding:18px;text-align:center;position:sticky;top:0}
+nav a{color:#fff;margin:0 15px;text-decoration:none;font-size:22px;padding:10px 15px;border-radius:6px}
+nav a:hover{background:#ff6b00}
+
+.hero{height:550px;position:relative;display:flex;align-items:center;justify-content:center;color:#fff;font-size:50px;font-weight:bold}
+.slide{position:absolute;width:100%;height:100%;background-size:cover;background-position:center;opacity:0;transition:1s}
+.active{opacity:1}
+.overlay{position:absolute;width:100%;height:100%;background:rgba(0,0,0,0.5)}
+.hero-text{z-index:2;text-align:center}
+
+.container{padding:40px}
+h2{font-size:44px;margin-bottom:15px;color:#8B0000}
+h3{font-size:28px}
+
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+
+.menu-item{background:#fff;border-radius:15px;padding:20px;box-shadow:0 4px 10px rgba(0,0,0,0.15);transition:.3s}
+.menu-item:hover{transform:scale(1.05)}
+
+.contact{background:#fff;padding:40px;border-radius:10px;text-align:center}
+.contact button{width:80%;margin:12px 0;font-size:24px;padding:16px;border-radius:8px;cursor:pointer}
+.contact a{text-decoration:none}
+
+footer{background:#222;color:#fff;text-align:center;padding:20px;margin-top:20px}
+
+.badge{background:#ffcc00;color:#000;padding:5px 10px;border-radius:5px;font-size:16px;margin-left:10px}
+
+.review{background:#fff;padding:20px;margin-top:15px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.1)}
+
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:15px;border-radius:50%;font-size:24px;text-decoration:none}
+
+.interior-section{margin-top:30px;height:400px;background:url('https://images.unsplash.com/photo-1552566626-52f8b828add9') center/cover no-repeat;display:flex;align-items:center;justify-content:center}
+.interior-overlay{background:rgba(0,0,0,0.6);color:white;padding:30px;text-align:center;border-radius:10px}
+
+</style>
+</head>
+<body>
+
+<header>
+<h1>Liberty Restaurant</h1>
+<p>Best Food Experience in Akim Oda 🍽️</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+<div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1604908176997-125f25cc6f3d')"></div>
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1')"></div>
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1543352634-99a5d50ae78e')"></div>
+<div class="overlay"></div>
+<div class="hero-text">Taste You Will Never Forget 😋</div>
+</div>
+
+<div class="container">
+<h2>Why Choose Us</h2>
+<p>✔ Fresh Ingredients ✔ Fast Service ✔ Affordable Prices ✔ Clean Environment</p>
+<p><strong>Special Offer:</strong> Free drink on orders 🎉</p>
+</div>
+
+<div class="container" id="about">
+<h2>About Us</h2>
+<p>We are one of the best restaurants in Akim Oda serving quality Ghanaian dishes daily.</p>
+<p><strong>Opening Hours:</strong> 8:00 AM – 10:00 PM (Mon–Sun)</p>
+</div>
+
+<div class="container" id="menu">
+<h2>Our Menu</h2>
+<div class="menu-grid">
+<div class="menu-item"><h3>Jollof Rice <span class="badge">Popular</span></h3><p>Served with chicken and plantain.</p></div>
+<div class="menu-item"><h3>Banku & Tilapia</h3><p>Grilled tilapia with pepper sauce.</p></div>
+<div class="menu-item"><h3>Fried Rice</h3><p>Served with chicken or beef.</p></div>
+<div class="menu-item"><h3>Waakye</h3><p>Rice Beans Stew with gari, spaghetti, egg and meat.</p></div>
+<div class="menu-item"><h3>Fufu</h3><p>Served with light or palm nut soup.</p></div>
+<div class="menu-item"><h3>Kenkey & Fish</h3><p>Served with pepper and fish.</p></div>
+</div>
+<h2>Beverages</h2>
+<div class="menu-grid">
+<div class="menu-item"><h3>Coca-Cola</h3></div>
+<div class="menu-item"><h3>Malt</h3></div>
+<div class="menu-item"><h3>Juice</h3></div>
+<div class="menu-item"><h3>Water</h3></div>
+</div>
+</div>
+
+<div class="container">
+<h2>Customer Reviews</h2>
+<div class="review">⭐️⭐️⭐️⭐️⭐️ “Best food in Akim Oda!”</div>
+<div class="review">⭐️⭐️⭐️⭐️ “Fast service and tasty meals.”</div>
+</div>
+
+<div class="container" id="contact">
+<h2>Contact Us</h2>
+<div class="contact">
+<p><strong>Location:</strong> Akim Oda</p>
+<p><strong>Phone:</strong> +233 530916075</p>
+<p><strong>Email:</strong> liberty@gmail.com</p>
+<p><strong>Delivery:</strong> Available 🚚</p>
+
+<!-- Buttons stacked in one column -->
+<a href="tel:+233000000000"><button>Call Now</button></a>
+<a href="https://wa.me/233530916075" target="_blank"><button style="background:#25D366;">Chat with us on WhatsApp</button></a>
+<a href="https://www.google.com/maps/dir/?api=1&destination=Akim+Oda&travelmode=driving" target="_blank"><button>View Directions on Google Map</button></a>
+</div>
+</div>
+
+<div class="interior-section">
+<div class="interior-overlay">
+<h2>Enjoy a Comfortable Dining Experience</h2>
+<p>Relax and enjoy your meals in a beautiful environment.</p>
+</div>
+</div>
+
+<footer>
+<p>&copy; 2026 Liberty Restaurant | Designed professionally</p>
+</footer>
+
+<script>
+let slides=document.querySelectorAll('.slide');let i=0;
+setInterval(()=>{slides[i].classList.remove('active');i=(i+1)%slides.length;slides[i].classList.add('active')},3000);
+</script>
+
+</body>
+</html>
